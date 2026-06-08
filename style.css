@@ -1,0 +1,339 @@
+/* ==========================================
+   1. Google Fonts & Reset
+   ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   2. Header & Navigation
+   ========================================== */
+header {
+    background-color: #111111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.logo h1 {
+    color: #D4AF37; /* Luxury Gold */
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+
+.logo span {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #b3b3b3;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #D4AF37;
+}
+
+nav ul li a.active {
+    color: #D4AF37;
+    border-bottom: 1px solid #D4AF37;
+    padding-bottom: 5px;
+}
+
+/* ==========================================
+   3. Hero Section
+   ========================================== */
+#home {
+   /* Replace the background property under #home in your style.css with this: */
+background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(17, 17, 17, 1)), 
+            url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+#home h2 {
+    font-size: 3.5rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+#home p {
+    font-size: 1.2rem;
+    color: #d4d4d4;
+    margin-bottom: 40px;
+    max-width: 600px;
+    font-weight: 300;
+}
+
+#home a {
+    background-color: #D4AF37;
+    color: #111111;
+    text-decoration: none;
+    padding: 15px 40px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#home a:hover {
+    background-color: #ffffff;
+    letter-spacing: 3px;
+}
+
+/* ==========================================
+   4. Layout Sections (General)
+   ========================================== */
+section {
+    padding: 100px 8%;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+section > p {
+    text-align: center;
+    color: #b3b3b3;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+    font-size: 1.05rem;
+}
+
+/* ==========================================
+   5. Rooms Grid
+   ========================================== */
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+.room-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: #D4AF37; /* Luxury Gold */
+    font-weight: 600;
+    padding: 0 20px;
+    margin-bottom: 5px;
+}
+
+.price-type {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+.room-card {
+    background-color: #111111;
+    border: 1px solid #2a2a2a;
+    transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    border-color: #D4AF37;
+}
+
+.room-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.room-card h3 {
+    font-size: 1.4rem;
+    color: #ffffff;
+    padding: 25px 20px 10px 20px;
+}
+
+.room-card p {
+    color: #a0a0a0;
+    padding: 0 20px 25px 20px;
+    font-size: 0.95rem;
+}
+
+/* ==========================================
+   6. Amenities Layout
+   ========================================== */
+#amenities {
+    background-color: #111111;
+}
+
+.amenity-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.amenity-item {
+    padding: 30px;
+    background-color: #1a1a1a;
+    border-left: 3px solid #D4AF37;
+}
+
+.amenity-item h3 {
+    color: #ffffff;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.amenity-item p {
+    color: #999999;
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   7. About Section
+   ========================================== */
+#about {
+    text-align: center;
+    background: linear-gradient(rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.85)),
+                url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+}
+
+#about p {
+    max-width: 800px;
+    color: #e0e0e0;
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   8. Inquiry Form
+   ========================================== */
+#inquiry {
+    background-color: #111111;
+}
+
+form {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    padding: 40px;
+    border: 1px solid #2a2a2a;
+}
+
+form label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    color: #D4AF37;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #222222;
+    border: 1px solid #333333;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    background-color: #D4AF37;
+    color: #111111;
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #ffffff;
+}
+
+/* ==========================================
+   9. Footer
+   ========================================== */
+footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #1a1a1a;
+}
+
+footer p {
+    color: #666666;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* Responsive design for tablets/phones */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #home h2 {
+        font-size: 2.2rem;
+    }
+    section {
+        padding: 60px 5%;
+    }
+}
